@@ -1,0 +1,53 @@
+# Environment & Secrets
+.env
+.env.local
+*.env
+*.key
+*.crt
+*.pem
+
+# Database backups (large files)
+*.sql
+*.dump
+backup.sql
+newbackup.sql
+bgi_inventory.sql
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+*.egg-info/
+dist/
+build/
+
+# Node.js
+node_modules/
+.next/
+out/
+dist/
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# PM2
+.pm2/
+
+# SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# Nginx
+*.conf.backup
